@@ -1,0 +1,6 @@
+requests
+torch
+fastapi
+uvicorn
+numpy
+torchvision
