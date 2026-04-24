@@ -5,3 +5,6 @@ __pycache__/
 .env
 frontend/.env
 backend/.env
+facerecserver/facerecserver/data/
+frontend/__pycache__/
+backend/__pycache__/
